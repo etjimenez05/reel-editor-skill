@@ -36,4 +36,4 @@ Open `reel-editor/SKILL.md` and edit the **House style** section: your font, you
 
 ---
 
-Made by [@et_jimenez](https://instagram.com/et_jimenez). Style rules adapted from [@hugomxnning](https://instagram.com/hugomxnning)'s guide.
+Made by [@et_jimenez](https://instagram.com/et_jimenez). 
